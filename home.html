@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asha's Tea Shop</title>
+<meta name="description" content="A made-up tea shop on a real website. Open the door, find the cat, look for your cup.">
+<meta name="theme-color" content="#141B3C">
+<link rel="stylesheet" href="shop.css">
+</head>
+<body>
+
+<div id="street">
+  <div class="stars" aria-hidden="true"></div>
+  <div class="front">
+    <div class="sign"><b>Asha's</b><span>tea shop</span></div>
+    <div class="awning" aria-hidden="true"></div>
+    <div class="wall">
+      <div class="window" aria-hidden="true"><i></i><svg viewBox="0 0 60 60"><use href="#cup"/></svg></div>
+      <button id="door" aria-label="Open the door and come in">
+        <span class="inside" aria-hidden="true"></span>
+        <span class="leaf" aria-hidden="true"><span class="glass"><em>open</em></span><span class="knob"></span></span>
+      </button>
+    </div>
+    <div class="step" aria-hidden="true"></div>
+  </div>
+  <p class="hint">Tap the door</p>
+</div>
+
+<main id="shop">
+  <header>
+    <p id="hello">Hello!</p>
+    <h1>You made it.</h1>
+    <p>This shop was a drawing. Then it got a real address, and you opened the door.</p>
+  </header>
+
+  <figure>
+    <img src="/tea.jpg" width="640" height="434" alt="Two cups of milky masala tea on a woven tray">
+    <figcaption>Today's tea. Yes, both of them are for you.</figcaption>
+  </figure>
+
+  <section class="board" aria-labelledby="menu">
+    <h2 id="menu">Menu</h2>
+    <ul>
+      <li><b>Masala tea</b><span>the one Mum orders</span></li>
+      <li><b>Ginger tea</b><span>for rainy days</span></li>
+      <li><b>Cardamom tea</b><span>for good news</span></li>
+      <li><b>Very strong tea</b><span>for finding bugs at 2 a.m.</span></li>
+    </ul>
+    <p>Everything is free, because nobody can drink a website.</p>
+  </section>
+
+  <section class="shelf" aria-labelledby="cups">
+    <h2 id="cups">100 cups, 100 people</h2>
+    <p id="count"></p>
+    <div id="grid"></div>
+  </section>
+
+  <footer>
+    <p><b>Asha is made up. This website is real.</b> It sells nothing and it doesn't keep anything about you.</p>
+    <p>We built it in a <a href="https://www.youtube.com/@devunfold">DevUnfold</a> video, and it broke on the way here.</p>
+  </footer>
+</main>
+
+<div id="note" role="status" aria-live="polite"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="cup" viewBox="0 0 60 60">
+    <path d="M44 24h5a8 8 0 0 1 0 17h-7" fill="none" stroke="var(--c,#2B4BA0)" stroke-width="5"/>
+    <path d="M9 17h36v20a15 15 0 0 1-15 15h-6A15 15 0 0 1 9 37z" fill="var(--c,#2B4BA0)"/>
+    <path d="M9 30h36v7H9z" fill="var(--d,#F4C04E)"/>
+    <ellipse cx="27" cy="17" rx="18" ry="5" fill="#fff"/>
+    <ellipse cx="27" cy="17.6" rx="14.5" ry="3.4" fill="var(--t,#E3E7EA)"/>
+  </symbol>
+  <symbol id="cat" viewBox="0 0 60 60">
+    <path d="M17 48L12 32 10 7l13 9h14l13-9-2 25-12 16z" fill="#2A2438"/>
+    <path d="M13.500 12l6 5-5 4zM46.500 12l-6 5 5 4z" fill="#E98A9B"/>
+    <g class="eyes"><ellipse cx="22" cy="29" rx="4.600" ry="5.200" fill="#F9D648"/><ellipse cx="38" cy="29" rx="4.600" ry="5.200" fill="#F9D648"/><ellipse cx="22" cy="29" rx="1.500" ry="4.400" fill="#111"/><ellipse cx="38" cy="29" rx="1.500" ry="4.400" fill="#111"/></g>
+    <path d="M28 36h4l-2 2.600z" fill="#E98A9B"/>
+  </symbol>
+</svg>
+
+<script src="cups.js"></script>
+<script src="shop.js"></script>
+</body>
+</html>
